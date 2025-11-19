@@ -3,36 +3,4 @@
 This project is a Machine Learning–based Crop Recommendation System that suggests the most suitable crop to grow based on soil nutrients and environmental conditions.
 The model is deployed using Streamlit for easy interaction.
 
-Features
 
-Predicts the best crop based on user inputs
-
-Uses Random Forest Classifier for accurate prediction
-
-Simple and interactive Streamlit UI
-
-Inputs include:
-
-Nitrogen (N)
-
-Phosphorus (P)
-
-Potassium (K)
-
-Temperature
-
-Humidity
-
-pH
-
-Rainfall
-
-Machine Learning Model
-
-Dataset used: crop_recommendation.csv
-
-Model: Random Forest Classifier
-
-Achieved high accuracy after training
-
-The trained model is saved as model.pkl
